@@ -53,6 +53,5 @@ def login_user(page: Page, email: str, password: str):
     page.get_by_role("button", name="Sign In").click()
 
 
-
 def open_home_page(page):
     page.goto("https://testomat.io/")
